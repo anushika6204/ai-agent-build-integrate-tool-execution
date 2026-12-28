@@ -1,0 +1,18 @@
+{
+  "allowed_tools": [
+    "search"
+  ],
+  "allowed_roles": [
+    "researcher",
+    "operator"
+  ],
+  "allowed_scopes": [
+    "public_research"
+  ],
+  "max_calls": 5,
+  "max_results": 5,
+  "max_query_chars": 200,
+  "max_output_chars": 2000,
+  "timeout_seconds": 1.0,
+  "max_cost_units": 1
+}

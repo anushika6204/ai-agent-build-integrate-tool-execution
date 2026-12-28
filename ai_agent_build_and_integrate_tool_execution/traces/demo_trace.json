@@ -1,0 +1,16 @@
+{
+  "timestamp_utc": "2026-12-28T06:35:00.434117+00:00",
+  "correlation_id": "demo-00000001",
+  "tool_name": "search",
+  "owner": "researcher",
+  "status": "completed",
+  "error_code": "",
+  "evidence_id": "ev-0f8ced2398f9",
+  "elapsed_ms": 0,
+  "result_count": 1,
+  "provenance": {
+    "adapter": "deterministic_fixture",
+    "policy": "application_enforced"
+  },
+  "redaction": "request arguments and user-provided query omitted"
+}

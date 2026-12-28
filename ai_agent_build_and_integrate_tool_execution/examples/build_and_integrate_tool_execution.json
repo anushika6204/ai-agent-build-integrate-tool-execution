@@ -1,0 +1,12 @@
+{
+  "correlation_id": "demo-00000001",
+  "tool_name": "search",
+  "arguments": {
+    "q": "tool execution"
+  },
+  "requested_by": "researcher",
+  "scope": "public_research",
+  "idempotency_key": "demo-key-0001",
+  "created_at": 1000,
+  "expires_at": 2000
+}

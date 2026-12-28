@@ -1,0 +1,1 @@
+Run `PYTHONPATH=src python examples/run_demo.py` (or set `PYTHONPATH=src` in PowerShell) to regenerate `demo_trace.json`. The trace contains no raw query or request arguments. `timeout_trace.json` is a deterministic synthetic timeout record.
