@@ -103,3 +103,18 @@ Only synthetic fixtures are included. The trace stores correlation ID, status, t
 ## Limitations
 
 This is a single-process teaching implementation, not a production executor. It has no live search provider, distributed lock, persistent replay ledger, real billing integration, or hard asynchronous cancellation. These omissions are intentional because the assessment requires deterministic behavior and synthetic fixtures.
+
+
+## Interactive web console
+
+A Streamlit interface provides tabs for overview, guarded execution, policy/safety, redacted evidence traces, and test guidance.
+
+Run locally from the repository root:
+
+```powershell
+python -m pip install -r requirements.txt
+$env:PYTHONPATH = "src"
+streamlit run app.py --server.address 0.0.0.0 --server.port 8501
+```
+
+Open http://localhost:8501. The interface uses deterministic fixtures only; it does not make live web requests. Session evidence is in-memory and resets when the app restarts.
