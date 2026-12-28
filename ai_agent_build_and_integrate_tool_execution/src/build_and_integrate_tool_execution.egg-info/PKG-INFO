@@ -1,7 +1,0 @@
-Metadata-Version: 2.2
-Name: build-and-integrate-tool-execution
-Version: 1.0.0
-Summary: A deterministic, policy-guarded tool execution runtime
-Requires-Python: >=3.11
-Provides-Extra: test
-Requires-Dist: pytest==8.3.5; extra == "test"
